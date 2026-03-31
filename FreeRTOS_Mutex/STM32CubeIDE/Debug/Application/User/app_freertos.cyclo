@@ -1,0 +1,5 @@
+C:/Users/Esame/Documents/STM-lezione9/FreeRTOS_Mutex/Src/app_freertos.c:185:6:MX_FREERTOS_Init	4
+C:/Users/Esame/Documents/STM-lezione9/FreeRTOS_Mutex/Src/app_freertos.c:290:6:Thread1_Entry	2
+C:/Users/Esame/Documents/STM-lezione9/FreeRTOS_Mutex/Src/app_freertos.c:361:6:Thread2_Entry	2
+C:/Users/Esame/Documents/STM-lezione9/FreeRTOS_Mutex/Src/app_freertos.c:433:6:StartTask03	1
+C:/Users/Esame/Documents/STM-lezione9/FreeRTOS_Mutex/Src/app_freertos.c:480:6:StartTask04	2
